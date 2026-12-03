@@ -11,6 +11,8 @@
 
 ## 還原方式
 
+分割檔以 [Git LFS](https://git-lfs.com/) 儲存，clone 前請先安裝 Git LFS 並執行一次 `git lfs install`，否則 clone 下來的只會是一百多 bytes 的指標檔（合併出來的 zip 會是壞的，SHA-256 也對不上）。
+
 ```bash
 for i in 1 2 3 4; do git clone https://github.com/chihyu-wang-tsmc/ISPD2025_benchmarks-part$i; done
 cat ISPD2025_benchmarks-part*/ISPD2025_benchmarks.zip.part* > ISPD2025_benchmarks.zip
